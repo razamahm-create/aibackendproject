@@ -1,1 +1,0 @@
-print('Hello! This is Day 3 of MISY 350.')
